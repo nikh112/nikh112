@@ -19,5 +19,4 @@ Computer Science student at UW–Madison with experience building game systems, 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ### 🔗 Connect With Me
-- 🌐 **Portfolio:** https://portfolio-jorus.vercel.app/
 - ✉️ **Email:** nikhil.hathwar@gmail.com
